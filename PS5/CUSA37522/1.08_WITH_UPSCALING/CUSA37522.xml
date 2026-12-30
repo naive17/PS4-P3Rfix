@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA37522</ID>
+    </TitleID>
+    <Metadata Title="Persona 3 Reload EU"
+              Name="60 FPS"
+              Author="Gezine"
+              PatchVer="1.00"
+              AppVer="01.08"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x197DFDB" Value="31F6"/>
+            <Line Type="bytes" Address="0x197E161" Value="31F6"/>
+            <Line Type="bytes" Address="0x197CCD7" Value="EB5D"/>
+            <Line Type="bytes" Address="0x198F680" Value="BA00000000"/>
+            <Line Type="bytes" Address="0x197D1EB" Value="EB07"/>
+            <Line Type="bytes" Address="0x197D11D" Value="9090"/>
+            <Line Type="bytes" Address="0x197D124" Value="9090"/>
+            <Line Type="bytes" Address="0x197D131" Value="9090"/>
+            <Line Type="bytes" Address="0x6A1F800" Value="48B8000000000000504066480F6EC0E9BC4A12FB"/>
+            <Line Type="bytes" Address="0x1B442C8" Value="E933B5ED04909090"/>
+            <Line Type="bytes" Address="0x6A1F816" Value="48B8000000000000504066480F6EC0E9965312FB"/>
+            <Line Type="bytes" Address="0x1B44BB8" Value="E959ACED04909090"/>
+            <Line Type="bytes" Address="0x6A1F82C" Value="C787B000000000007042E9615CFEFC"/>
+            <Line Type="bytes" Address="0x3A05494" Value="E993A30103909090"/>
+            <Line Type="bytes" Address="0x6A1F83D" Value="B900007042660F6EC131C9E9473154FD"/>
+            <Line Type="bytes" Address="0x3F6298F" Value="E9A9CEAB02"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Persona 3 Reload EU"
+              Name="Disable All Effects"
+              Author="Gezine"
+              PatchVer="1.00"
+              AppVer="01.08"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x2C5042E" Value="EB5A"/>
+            <Line Type="bytes" Address="0x3F51E0E" Value="E93DDAAC0290909090909090909090"/>
+            <Line Type="bytes" Address="0x6A1F850" Value="488B05811229018B003D000400007E05B800040000898560FFFFFFE9AD2553FD"/>
+            <Line Type="bytes" Address="0x3F51E2B" Value="E950DAAC020F1F440000"/>
+            <Line Type="bytes" Address="0x6A1F880" Value="488B0561122901448B384181FF000400007E0641BF00040000E9972553FD"/>
+            <Line Type="bytes" Address="0x2D523FE" Value="B902000000"/>
+            <Line Type="bytes" Address="0x286B7F0" Value="31C0C3"/>
+            <Line Type="bytes" Address="0x2D8B331" Value="EB"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Persona 3 Reload EU"
+              Name="Lower Resolution"
+              Author="Gezine"
+              PatchVer="1.00"
+              AppVer="01.08"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x3A0C1C4" Value="9090"/>
+            <Line Type="bytes" Address="0x3A0C1C6" Value="808D2AFFFFFF08"/>
+            <Line Type="bytes" Address="0x3A0C224" Value="9090"/>
+            <Line Type="bytes" Address="0x3A0C346" Value="9090"/>
+            <Line Type="bytes" Address="0x3A0C348" Value="C5FA100560360103"/>
+            <Line Type="bytes" Address="0x6A1F9B0" Value="0000003F"/>
+        </PatchList>
+    </Metadata>
+</Patch>
