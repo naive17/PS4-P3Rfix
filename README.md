@@ -4,6 +4,7 @@ PS4 Persona 3 Reload patch (cheat) file that enables 60fps and disables motion b
 Supported version are  
 CUSA36157 (China/Korea) 1.07 and 1.08  
 CUSA37521 (USA) 1.07  
+CUSA37522 (EUR) 1.08
 
 ---
 
