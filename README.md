@@ -6,6 +6,8 @@ CUSA36157 (China/Korea) 1.07 and 1.08
 CUSA37521 (USA) 1.07  
 CUSA37522 (EUR) 1.08
 
+### The eur version of the pathes have the UPSCALING version that allows to render the game at lower resolution, to really hit 60fps almost everywhere, should be the preferred way of using this patch (it disables SSAO and SSR and hi res shadows too)
+
 ---
 
 ## PS4
